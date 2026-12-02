@@ -74,7 +74,7 @@ The application follows a layered architecture:
 1. Clone the repository:
 
    ```bash
-   git clone YOUR_GITHUB_REPOSITORY_URL
+  git clone https://github.com/Rohit-28-stack/JobConnect.git
    ```
 
 2. Navigate to the project directory:
