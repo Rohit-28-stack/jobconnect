@@ -52,4 +52,68 @@ JobConnect is a backend-driven job portal application developed using Java and S
 
 The application follows a layered architecture:
 
-- Controller
+- Controller – Handles incoming HTTP requests.
+- Service – Contains business logic.
+- Repository – Handles database operations.
+- Entity – Represents database tables.
+- DTO – Transfers data between application layers.
+- Security – Handles authentication and authorization.
+- Exception – Manages application errors.
+
+## ⚙️ Getting Started
+
+### Prerequisites
+
+- Java 21
+- Maven
+- PostgreSQL
+- IntelliJ IDEA or any Java IDE
+
+### Installation
+
+1. Clone the repository:
+
+   ```bash
+   git clone YOUR_GITHUB_REPOSITORY_URL
+   ```
+
+2. Navigate to the project directory:
+
+   ```bash
+   cd jobconnect
+   ```
+
+3. Configure your PostgreSQL database and update the application configuration.
+
+4. Configure your email credentials if email functionality is enabled.
+
+5. Run the application:
+
+   ```bash
+   mvn spring-boot:run
+   ```
+
+## 🔐 Environment Configuration
+
+Configure your database, JWT secret, and email credentials through environment variables or your local application configuration.
+
+Do not commit passwords, API keys, JWT secrets, or other sensitive credentials to GitHub.
+
+## 📡 API Documentation
+
+The application exposes RESTful APIs for:
+
+- Authentication
+- User Management
+- Job Management
+- Job Applications
+- Resume Management
+
+Refer to the controller classes for available endpoints and request details.
+
+## 👨‍💻 Author
+
+Rohit Sayaji Surve
+
+- GitHub: https://github.com/Rohit-28-stack
+- LinkedIn: https://www.linkedin.com/in/rohit-surve28
